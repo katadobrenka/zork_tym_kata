@@ -1,3 +1,5 @@
+# prospeepodat studium na vscht: dat si pivo v carbonu, udelat laborky OACH, kariérní poradna, ziskat potvrzeni o studiu
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -20,6 +22,12 @@ class Room:
 pkc = Room(name="PKC", popis="Místo, kde lze najít pomocnou ruku")
 respirium = Room(name="Respirium", popis="Místo k odpočinku i studování")
 ia_kancl = Room(name="IAESTE kancelář", popis="Místo chaosu a přátelské atmosféry")
+carbon = Room(name="Carbon", popis="Místo zábavy a veselí")
+lab = Room(name="Laboratoř anorganické chemie", popis="Chemická laboratoř")
+dekanat = Room(
+    name="Děkanát",
+    popis="Místo, kde se dá vyřešit spoustu problémů souvisejících se studiem",
+)
 
 
 def connect(start: Room, dir: str, end: Room):
